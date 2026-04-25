@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>wixo | bio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="card">
+  <div class="avatar"></div>
+  <h1 id="songTitle">𝕨𝕚𝕩𝕠</h1>
+
+  <div class="buttons">
+    <a href="https://t.me/bogatii_hui" target="_blank">Telegram</a>
+    <a href="https://t.me/nishii_hui" target="_blank">Мой ТГК</a>
+    <a href="https://tiktok.com/@bogatii_hui" target="_blank">TikTok</a>
+    <a href="https://steamcommunity.com/profiles/76561199664750722/" target="_blank">Стим профиль</a>
+  </div>
+
+  <div class="music">
+    <input type="range" id="progress" value="0" max="100">
+    <div class="time">
+      <span id="current">0:00</span> / <span id="duration">0:00</span>
+    </div>
+
+    <div class="controls">
+      <button id="prevBtn">⏮</button>
+      <button id="playBtn">▶</button>
+      <button id="nextBtn">⏭</button>
+      <button id="loopBtn"> Off</button>
+    </div>
+  </div>
+
+  <audio id="audio"></audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
